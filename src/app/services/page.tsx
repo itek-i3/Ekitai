@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Container from "@/components/Container";
 import { services } from "@/data/services";
 
@@ -29,53 +29,36 @@ export default function ServicesPage() {
         </Container>
       </section>
 
-      {/* Quick nav */}
-      <section className="border-b border-slate-200 bg-white py-6">
+      <section className="py-20">
         <Container>
-          <div className="flex flex-wrap gap-2">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (
-              <a
+              <Link
                 key={service.slug}
-                href={`#${service.slug}`}
-                className="rounded-full border border-slate-200 px-3 py-1.5 text-xs font-medium text-navy-800 hover:border-gold-400 hover:text-gold-600"
+                href={`/services/${service.slug}`}
+                className="group flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
-                {service.number}. {service.title}
-              </a>
+                <div className="flex items-center justify-between">
+                  <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                    <service.icon className="h-6 w-6 text-gold-400" />
+                  </div>
+                  <span className="text-3xl font-bold text-slate-200">{service.number}</span>
+                </div>
+                <h2 className="mt-4 text-lg font-semibold text-navy-900 group-hover:text-gold-600">
+                  {service.title}
+                </h2>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">
+                  {service.summary}
+                </p>
+                <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-navy-800 group-hover:text-gold-600">
+                  Learn more
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Link>
             ))}
           </div>
         </Container>
       </section>
-
-      {services.map((service, index) => (
-        <section
-          key={service.slug}
-          id={service.slug}
-          className={`scroll-mt-24 py-16 ${index % 2 === 1 ? "bg-slate-50" : "bg-white"}`}
-        >
-          <Container>
-            <div className="grid grid-cols-1 gap-10 lg:grid-cols-3">
-              <div className="lg:col-span-1">
-                <span className="text-5xl font-bold text-slate-200">{service.number}</span>
-                <div className="mt-2 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-navy-900">
-                  <service.icon className="h-7 w-7 text-gold-400" />
-                </div>
-                <h2 className="mt-4 text-2xl font-bold text-navy-900">{service.title}</h2>
-                <p className="mt-3 text-base leading-relaxed text-slate-600">{service.summary}</p>
-              </div>
-              <div className="lg:col-span-2">
-                <ul className="grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
-                  {service.bullets.map((bullet) => (
-                    <li key={bullet} className="flex items-start gap-2 text-sm text-slate-700">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-green-600" />
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </Container>
-        </section>
-      ))}
 
       <section className="bg-navy-950">
         <Container className="flex flex-col items-center gap-6 py-16 text-center">

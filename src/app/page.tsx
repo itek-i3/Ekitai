@@ -137,7 +137,7 @@ export default function Home() {
             {services.slice(0, 6).map((service) => (
               <Link
                 key={service.slug}
-                href={`/services#${service.slug}`}
+                href={`/services/${service.slug}`}
                 className="group rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
                 <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
