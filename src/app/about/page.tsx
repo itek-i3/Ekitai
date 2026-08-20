@@ -82,7 +82,7 @@ const ethicsPillars = [
 export default function AboutPage() {
   return (
     <div>
-      <section className="bg-navy-950 py-20">
+      <section className="bg-navy-deep py-20">
         <Container>
           <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
             About Ekitai Consulting Ltd.
@@ -136,7 +136,7 @@ export default function AboutPage() {
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {qualityPillars.map((pillar) => (
               <div key={pillar.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <pillar.icon className="h-6 w-6 text-gold-400" />
                 </div>
                 <h3 className="mt-4 text-base font-semibold text-navy-900">{pillar.title}</h3>
@@ -154,7 +154,7 @@ export default function AboutPage() {
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {coreValues.map((value) => (
               <div key={value.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <value.icon className="h-6 w-6 text-gold-400" />
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-navy-900">{value.title}</h3>
@@ -177,7 +177,7 @@ export default function AboutPage() {
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {commitmentPillars.map((pillar) => (
               <div key={pillar.title} className="rounded-xl border border-white/10 bg-white/5 p-6">
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-gold-500">
+                <div className="icon-tile-gold inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <pillar.icon className="h-6 w-6 text-navy-950" />
                 </div>
                 <h3 className="mt-4 text-base font-semibold text-white">{pillar.title}</h3>
@@ -200,7 +200,7 @@ export default function AboutPage() {
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {ethicsPillars.map((pillar) => (
               <div key={pillar.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <pillar.icon className="h-6 w-6 text-gold-400" />
                 </div>
                 <h3 className="mt-4 text-base font-semibold text-navy-900">{pillar.title}</h3>

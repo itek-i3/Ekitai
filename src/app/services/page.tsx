@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <div>
-      <section className="bg-navy-950 py-20">
+      <section className="bg-navy-deep py-20">
         <Container>
           <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
             What We Do
@@ -39,7 +39,7 @@ export default function ServicesPage() {
                 className="group flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
                 <div className="flex items-center justify-between">
-                  <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                  <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                     <service.icon className="h-6 w-6 text-gold-400" />
                   </div>
                   <span className="text-3xl font-bold text-slate-200">{service.number}</span>
@@ -60,7 +60,7 @@ export default function ServicesPage() {
         </Container>
       </section>
 
-      <section className="bg-navy-950">
+      <section className="bg-navy-deep">
         <Container className="flex flex-col items-center gap-6 py-16 text-center">
           <h2 className="text-3xl font-bold text-white sm:text-4xl">
             Need a customized solution for your organization?
@@ -70,7 +70,7 @@ export default function ServicesPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 rounded-md bg-gold-500 px-6 py-3 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-400"
+            className="btn-gold inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold text-navy-950"
           >
             Contact Us Today
             <ArrowRight className="h-4 w-4" />

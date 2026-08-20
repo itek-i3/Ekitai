@@ -11,16 +11,22 @@
   --font-sans: var(--font-inter);
   --font-heading: var(--font-poppins);
 
-  --color-navy-950: #060f20;
-  --color-navy-900: #0b1a33;
-  --color-navy-800: #102446;
-  --color-navy-700: #163158;
-  --color-navy-600: #1d3f70;
+  /* Deep, rich navy — the dominant brand tone */
+  --color-navy-1000: #030814;
+  --color-navy-950: #050e21;
+  --color-navy-900: #08152f;
+  --color-navy-850: #0b1d3d;
+  --color-navy-800: #0f254c;
+  --color-navy-700: #163662;
+  --color-navy-600: #1f4a80;
 
-  --color-gold-600: #b8892f;
-  --color-gold-500: #cb9d3d;
-  --color-gold-400: #d9b45e;
-  --color-gold-300: #e6c980;
+  /* Warm, luminous gold — used as an accent undertone throughout */
+  --color-gold-700: #92691e;
+  --color-gold-600: #b6862a;
+  --color-gold-500: #d1a13e;
+  --color-gold-400: #e0b95f;
+  --color-gold-300: #ecce87;
+  --color-gold-200: #f5e2b3;
 
   --color-green-700: #1f5e3a;
   --color-green-600: #276f45;
@@ -35,4 +41,45 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading), var(--font-sans), sans-serif;
+}
+
+/* Deep navy surface with subtle gold undertone for hero/CTA/header/footer sections */
+.bg-navy-deep {
+  background-color: var(--color-navy-950);
+  background-image:
+    radial-gradient(ellipse 90% 60% at 15% -10%, color-mix(in srgb, var(--color-gold-500) 12%, transparent), transparent),
+    linear-gradient(160deg, var(--color-navy-900) 0%, var(--color-navy-950) 45%, var(--color-navy-1000) 100%);
+}
+
+/* Icon tile: gradient navy with a fine gold ring, used for badges and avatars */
+.icon-tile {
+  background-image: linear-gradient(155deg, var(--color-navy-800), var(--color-navy-950));
+  border: 1px solid color-mix(in srgb, var(--color-gold-400) 25%, transparent);
+  box-shadow: inset 0 1px 0 0 color-mix(in srgb, var(--color-gold-300) 12%, transparent);
+}
+
+/* Gold gradient text for premium headline accents */
+.text-gold-gradient {
+  background-image: linear-gradient(100deg, var(--color-gold-300), var(--color-gold-500) 55%, var(--color-gold-600));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Gold-on-navy icon tile: inverse of .icon-tile, for accent badges */
+.icon-tile-gold {
+  background-image: linear-gradient(135deg, var(--color-gold-300), var(--color-gold-600));
+  box-shadow: 0 6px 18px -6px color-mix(in srgb, var(--color-gold-500) 60%, transparent);
+}
+
+/* Gold gradient button with a warm glow */
+.btn-gold {
+  background-image: linear-gradient(135deg, var(--color-gold-400), var(--color-gold-600));
+  box-shadow: 0 8px 24px -8px color-mix(in srgb, var(--color-gold-500) 55%, transparent);
+  transition: filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 10px 28px -6px color-mix(in srgb, var(--color-gold-500) 65%, transparent);
 }

@@ -19,7 +19,7 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-navy-950/95 backdrop-blur supports-backdrop-blur:bg-navy-950/80 border-b border-white/10">
+    <header className="sticky top-0 z-50 bg-navy-950/95 backdrop-blur supports-backdrop-blur:bg-navy-950/80 border-b border-gold-500/15">
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-3 lg:px-8">
         <Link href="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
           <Image
@@ -60,7 +60,7 @@ export default function Header() {
           </a>
           <Link
             href="/contact"
-            className="rounded-md bg-gold-500 px-4 py-2 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-400"
+            className="btn-gold rounded-md px-4 py-2 text-sm font-semibold text-navy-950"
           >
             Get in Touch
           </Link>
@@ -77,7 +77,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-white/10 bg-navy-950 md:hidden">
+        <div className="border-t border-gold-500/15 bg-navy-deep md:hidden">
           <nav className="flex flex-col gap-1 px-6 py-4">
             {navLinks.map((link) => {
               const isActive =

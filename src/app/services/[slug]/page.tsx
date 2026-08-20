@@ -42,7 +42,7 @@ export default async function ServiceDetailPage({
 
   return (
     <div>
-      <section className="bg-navy-950 py-20">
+      <section className="bg-navy-deep py-20">
         <Container>
           <nav className="flex items-center gap-1.5 text-xs text-slate-400">
             <Link href="/" className="hover:text-gold-400">
@@ -57,7 +57,7 @@ export default async function ServiceDetailPage({
           </nav>
 
           <div className="mt-6 flex items-center gap-4">
-            <div className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-gold-500">
+            <div className="icon-tile-gold inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-xl">
               <service.icon className="h-7 w-7 text-navy-950" />
             </div>
             <span className="text-5xl font-bold text-white/10">{service.number}</span>
@@ -118,7 +118,7 @@ export default async function ServiceDetailPage({
         </Container>
       </section>
 
-      <section className="bg-navy-950">
+      <section className="bg-navy-deep">
         <Container className="flex flex-col items-center gap-6 py-16 text-center">
           <h2 className="text-3xl font-bold text-white sm:text-4xl">
             Interested in this service?
@@ -130,7 +130,7 @@ export default async function ServiceDetailPage({
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-md bg-gold-500 px-6 py-3 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-400"
+              className="btn-gold inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold text-navy-950"
             >
               Contact Us Today
               <ArrowRight className="h-4 w-4" />

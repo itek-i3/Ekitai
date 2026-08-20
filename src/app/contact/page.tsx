@@ -36,7 +36,7 @@ const branchOffices = ["Nairobi", "Mombasa", "Kisumu", "Eldoret"];
 export default function ContactPage() {
   return (
     <div>
-      <section className="bg-navy-950 py-20">
+      <section className="bg-navy-deep py-20">
         <Container>
           <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
             Get In Touch
@@ -56,7 +56,7 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {contactCards.map((card) => (
               <div key={card.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <card.icon className="h-6 w-6 text-gold-400" />
                 </div>
                 <h3 className="mt-4 text-base font-semibold text-navy-900">{card.title}</h3>

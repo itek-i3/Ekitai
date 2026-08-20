@@ -39,7 +39,7 @@ const methodology = [
 export default function TeamPage() {
   return (
     <div>
-      <section className="bg-navy-950 py-20">
+      <section className="bg-navy-deep py-20">
         <Container>
           <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
             Key Personnel
@@ -62,7 +62,7 @@ export default function TeamPage() {
                 key={member.name}
                 className="rounded-xl border border-slate-200 bg-white p-6 text-center shadow-sm"
               >
-                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-navy-900 text-lg font-bold text-gold-400">
+                <div className="icon-tile mx-auto flex h-16 w-16 items-center justify-center rounded-full text-lg font-bold text-gold-400">
                   {getInitials(member.name)}
                 </div>
                 <h3 className="mt-4 text-base font-semibold text-navy-900">{member.name}</h3>
@@ -86,7 +86,7 @@ export default function TeamPage() {
           <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
             {methodology.map((item) => (
               <div key={item.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <item.icon className="h-6 w-6 text-gold-400" />
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-navy-900">{item.title}</h3>

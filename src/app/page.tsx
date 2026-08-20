@@ -10,12 +10,12 @@ export default function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-navy-950">
+      <section className="relative overflow-hidden bg-navy-deep">
         <div
-          className="absolute inset-0 opacity-20"
+          className="absolute inset-0 opacity-25"
           style={{
             backgroundImage:
-              "radial-gradient(circle at 20% 20%, var(--color-gold-500) 0, transparent 35%), radial-gradient(circle at 80% 0%, var(--color-green-500) 0, transparent 40%)",
+              "radial-gradient(circle at 15% 10%, var(--color-gold-500) 0, transparent 38%), radial-gradient(circle at 85% -5%, var(--color-gold-300) 0, transparent 30%)",
           }}
         />
         <Container className="relative py-24 sm:py-32">
@@ -25,7 +25,7 @@ export default function Home() {
           <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
             Professional Expertise.
             <br />
-            <span className="text-gold-400">Innovative Solutions.</span>
+            <span className="text-gold-gradient">Innovative Solutions.</span>
             <br />
             Sustainable Impact.
           </h1>
@@ -38,14 +38,14 @@ export default function Home() {
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 rounded-md bg-gold-500 px-6 py-3 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-400"
+              className="btn-gold inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold text-navy-950"
             >
               Explore Our Services
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-md border border-white/20 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+              className="inline-flex items-center gap-2 rounded-md border border-gold-400/30 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
             >
               Get in Touch
             </Link>
@@ -113,7 +113,7 @@ export default function Home() {
                 key={value.title}
                 className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <value.icon className="h-6 w-6 text-gold-400" />
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-navy-900">{value.title}</h3>
@@ -140,7 +140,7 @@ export default function Home() {
                 href={`/services/${service.slug}`}
                 className="group rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-navy-900">
+                <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <service.icon className="h-6 w-6 text-gold-400" />
                 </div>
                 <h3 className="mt-4 text-base font-semibold text-navy-900 group-hover:text-gold-600">
@@ -153,7 +153,7 @@ export default function Home() {
           <div className="mt-10 text-center">
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 rounded-md bg-navy-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-navy-800"
+              className="inline-flex items-center gap-2 rounded-md border border-gold-500/25 bg-navy-800 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-navy-700"
             >
               View All 11 Services
               <ArrowRight className="h-4 w-4" />
@@ -182,7 +182,7 @@ export default function Home() {
       </section>
 
       {/* CTA */}
-      <section className="bg-navy-950">
+      <section className="bg-navy-deep">
         <Container className="flex flex-col items-center gap-6 py-16 text-center">
           <h2 className="text-3xl font-bold text-white sm:text-4xl">
             Ready to work with a trusted consulting partner?
@@ -193,7 +193,7 @@ export default function Home() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 rounded-md bg-gold-500 px-6 py-3 text-sm font-semibold text-navy-950 transition-colors hover:bg-gold-400"
+            className="btn-gold inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold text-navy-950"
           >
             Contact Us Today
             <ArrowRight className="h-4 w-4" />

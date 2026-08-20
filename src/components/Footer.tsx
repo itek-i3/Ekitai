@@ -14,7 +14,7 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-navy-950 text-slate-300">
+    <footer className="bg-navy-deep border-t border-gold-500/15 text-slate-300">
       <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-10 px-6 py-14 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
           <Image
@@ -88,7 +88,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/10 py-6">
+      <div className="border-t border-gold-500/10 py-6">
         <p className="text-center text-xs text-slate-500">
           &copy; {year} Ekitai Consulting Ltd. All rights reserved.
         </p>
