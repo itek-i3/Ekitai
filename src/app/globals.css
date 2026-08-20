@@ -31,6 +31,10 @@
   --color-green-700: #1f5e3a;
   --color-green-600: #276f45;
   --color-green-500: #338956;
+
+  /* Warm ivory — softer than pure white for a premium editorial feel */
+  --color-cream-50: #faf7f0;
+  --color-cream-100: #f5efe1;
 }
 
 body {
@@ -82,4 +86,19 @@ h1, h2, h3, h4, h5, h6 {
 .btn-gold:hover {
   filter: brightness(1.08);
   box-shadow: 0 10px 28px -6px color-mix(in srgb, var(--color-gold-500) 65%, transparent);
+}
+
+/* Thin gold rule used as an editorial kicker accent next to eyebrow labels */
+.gold-rule {
+  display: inline-block;
+  width: 2.25rem;
+  height: 2px;
+  background-image: linear-gradient(90deg, var(--color-gold-500), var(--color-gold-300));
+}
+
+/* Framed photo treatment: rounded corners, soft shadow, fine gold border */
+.photo-frame {
+  border-radius: 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--color-gold-400) 30%, transparent);
+  box-shadow: 0 24px 48px -16px rgba(5, 14, 33, 0.35);
 }

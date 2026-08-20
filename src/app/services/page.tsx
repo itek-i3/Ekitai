@@ -15,9 +15,12 @@ export default function ServicesPage() {
     <div>
       <section className="bg-navy-deep py-20">
         <Container>
-          <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
-            What We Do
-          </span>
+          <div className="flex items-center gap-3">
+            <span className="gold-rule" />
+            <span className="text-sm font-semibold uppercase tracking-widest text-gold-400">
+              What We Do
+            </span>
+          </div>
           <h1 className="mt-6 max-w-3xl text-4xl font-bold text-white sm:text-5xl">
             Core Service Areas
           </h1>
@@ -36,7 +39,7 @@ export default function ServicesPage() {
               <Link
                 key={service.slug}
                 href={`/services/${service.slug}`}
-                className="group flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
+                className="group flex flex-col rounded-xl border border-gold-500/15 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
                 <div className="flex items-center justify-between">
                   <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">

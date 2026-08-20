@@ -38,9 +38,12 @@ export default function ContactPage() {
     <div>
       <section className="bg-navy-deep py-20">
         <Container>
-          <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
-            Get In Touch
-          </span>
+          <div className="flex items-center gap-3">
+            <span className="gold-rule" />
+            <span className="text-sm font-semibold uppercase tracking-widest text-gold-400">
+              Get In Touch
+            </span>
+          </div>
           <h1 className="mt-6 max-w-3xl text-4xl font-bold text-white sm:text-5xl">
             Contact Us
           </h1>
@@ -55,7 +58,7 @@ export default function ContactPage() {
         <Container>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {contactCards.map((card) => (
-              <div key={card.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div key={card.title} className="rounded-xl border border-gold-500/15 bg-white p-6 shadow-sm">
                 <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <card.icon className="h-6 w-6 text-gold-400" />
                 </div>
@@ -73,7 +76,7 @@ export default function ContactPage() {
         </Container>
       </section>
 
-      <section className="bg-slate-50 py-20">
+      <section className="bg-cream-50 py-20">
         <Container>
           <h2 className="text-center text-2xl font-bold text-navy-900">Branch Offices</h2>
           <p className="mt-2 text-center text-slate-600">

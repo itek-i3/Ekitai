@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight } from "lucide-react";
 import Container from "@/components/Container";
 import SectionHeading from "@/components/SectionHeading";
 import { services } from "@/data/services";
@@ -18,88 +19,118 @@ export default function Home() {
               "radial-gradient(circle at 15% 10%, var(--color-gold-500) 0, transparent 38%), radial-gradient(circle at 85% -5%, var(--color-gold-300) 0, transparent 30%)",
           }}
         />
-        <Container className="relative py-24 sm:py-32">
-          <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
-            Multidisciplinary Consulting Firm
-          </span>
-          <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-            Professional Expertise.
-            <br />
-            <span className="text-gold-gradient">Innovative Solutions.</span>
-            <br />
-            Sustainable Impact.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300">
-            Ekitai Consulting Ltd. delivers integrated strategy, human resource, procurement,
-            engineering, project management, research and capacity-building services to
-            government institutions, state corporations, development partners, NGOs, and
-            private sector organizations.
-          </p>
-          <div className="mt-10 flex flex-wrap gap-4">
-            <Link
-              href="/services"
-              className="btn-gold inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold text-navy-950"
-            >
-              Explore Our Services
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 rounded-md border border-gold-400/30 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
-            >
-              Get in Touch
-            </Link>
+        <Container className="relative grid grid-cols-1 items-center gap-12 pt-20 pb-28 sm:pt-28 lg:grid-cols-2 lg:pb-36">
+          <div>
+            <div className="flex items-center gap-3">
+              <span className="gold-rule" />
+              <span className="text-sm font-semibold uppercase tracking-widest text-gold-400">
+                Multidisciplinary Consulting Firm
+              </span>
+            </div>
+            <h1 className="mt-5 text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-[3.25rem]">
+              Professional Expertise.
+              <br />
+              <span className="text-gold-gradient">Innovative Solutions.</span>
+              <br />
+              Sustainable Impact.
+            </h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">
+              Ekitai Consulting Ltd. delivers integrated strategy, human resource, procurement,
+              engineering, project management, research and capacity-building services to
+              government institutions, state corporations, development partners, NGOs, and
+              private sector organizations.
+            </p>
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link
+                href="/services"
+                className="btn-gold inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold text-navy-950"
+              >
+                Explore Our Services
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 rounded-md border border-gold-400/30 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+              >
+                Get in Touch
+              </Link>
+            </div>
+          </div>
+
+          <div className="relative hidden lg:block">
+            <div className="absolute -inset-4 -z-10 rounded-2xl border border-gold-400/20" />
+            <div className="photo-frame relative aspect-[4/5] w-full overflow-hidden">
+              <Image
+                src="/images/photo-team-laptop.jpg"
+                alt="Ekitai Consulting Ltd. team reviewing client work"
+                fill
+                sizes="(min-width: 1024px) 480px, 0px"
+                className="object-cover"
+                priority
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-navy-950/40 via-transparent to-transparent" />
+            </div>
           </div>
         </Container>
       </section>
 
-      {/* Stats */}
-      <section className="bg-navy-900">
-        <Container className="grid grid-cols-2 gap-8 py-10 sm:grid-cols-4">
+      {/* Stats — elevated card overlapping the hero */}
+      <Container className="relative -mt-16 sm:-mt-20">
+        <div className="icon-tile grid grid-cols-2 gap-x-6 gap-y-8 rounded-2xl px-6 py-10 sm:grid-cols-4 sm:px-10">
           {stats.map((stat) => (
-            <div key={stat.label} className="text-center sm:text-left">
+            <div key={stat.label} className="text-center">
               <div className="text-3xl font-bold text-gold-400 sm:text-4xl">{stat.value}</div>
               <div className="mt-1 text-sm text-slate-300">{stat.label}</div>
             </div>
           ))}
-        </Container>
-      </section>
+        </div>
+      </Container>
 
       {/* About teaser */}
-      <section className="py-20 sm:py-24">
+      <section className="py-20 sm:py-28">
         <Container className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:items-center">
-          <div>
+          <div className="order-2 lg:order-1">
+            <div className="photo-frame relative aspect-[4/3] w-full overflow-hidden">
+              <Image
+                src="/images/photo-engineers.jpg"
+                alt="Ekitai Consulting Ltd. engineering and infrastructure advisory in the field"
+                fill
+                sizes="(min-width: 1024px) 560px, 100vw"
+                className="object-cover"
+              />
+            </div>
+          </div>
+          <div className="order-1 lg:order-2">
             <SectionHeading
               eyebrow="Who We Are"
               title="A trusted partner in consulting, procurement and business solutions"
               description="We bring together a highly skilled team of experts in strategy and governance, human resource management, project and programme management, engineering, procurement and supply chain management, research and analytics, ICT, environmental and social safeguards, institutional capacity building, and facility management."
             />
+            <div className="mt-6 flex flex-wrap gap-2">
+              {["People Centred", "Results Driven", "Trusted Partnerships", "Innovation in Action"].map(
+                (item) => (
+                  <span
+                    key={item}
+                    className="rounded-full border border-gold-500/30 bg-cream-50 px-4 py-1.5 text-sm font-medium text-navy-800"
+                  >
+                    {item}
+                  </span>
+                )
+              )}
+            </div>
             <Link
               href="/about"
-              className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy-800 hover:text-gold-600"
+              className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-navy-800 hover:text-gold-600"
             >
               Learn more about us
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <div className="grid grid-cols-2 gap-4">
-            {["People Centred", "Results Driven", "Trusted Partnerships", "Innovation in Action"].map(
-              (item) => (
-                <div
-                  key={item}
-                  className="flex items-center gap-3 rounded-lg border border-slate-200 bg-white p-5 shadow-sm"
-                >
-                  <CheckCircle2 className="h-6 w-6 shrink-0 text-green-600" />
-                  <span className="text-sm font-semibold text-navy-900">{item}</span>
-                </div>
-              )
-            )}
-          </div>
         </Container>
       </section>
 
       {/* Core values */}
-      <section className="bg-slate-50 py-20 sm:py-24">
+      <section className="bg-cream-50 py-20 sm:py-24">
         <Container>
           <SectionHeading
             eyebrow="What Drives Us"
@@ -111,7 +142,7 @@ export default function Home() {
             {coreValues.map((value) => (
               <div
                 key={value.title}
-                className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
+                className="rounded-xl border border-gold-500/15 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
                 <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <value.icon className="h-6 w-6 text-gold-400" />
@@ -138,7 +169,7 @@ export default function Home() {
               <Link
                 key={service.slug}
                 href={`/services/${service.slug}`}
-                className="group rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
+                className="group rounded-xl border border-gold-500/15 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
               >
                 <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <service.icon className="h-6 w-6 text-gold-400" />
@@ -163,16 +194,26 @@ export default function Home() {
       </section>
 
       {/* Partners */}
-      <section className="border-y border-slate-200 bg-slate-50 py-16">
-        <Container>
-          <p className="text-center text-sm font-semibold uppercase tracking-widest text-slate-500">
+      <section className="relative overflow-hidden py-20">
+        <div className="absolute inset-0">
+          <Image
+            src="/images/photo-handshake.jpg"
+            alt=""
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-navy-950/90" />
+        </div>
+        <Container className="relative">
+          <p className="text-center text-sm font-semibold uppercase tracking-widest text-gold-400">
             Collaborating for Impact &mdash; Trusted by Leading Institutions
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
             {partners.map((partner) => (
               <span
                 key={partner}
-                className="rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-navy-800"
+                className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-slate-100 backdrop-blur-sm"
               >
                 {partner}
               </span>

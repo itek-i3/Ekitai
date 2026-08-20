@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Container from "@/components/Container";
 import SectionHeading from "@/components/SectionHeading";
 import { coreValues } from "@/data/coreValues";
@@ -84,10 +85,13 @@ export default function AboutPage() {
     <div>
       <section className="bg-navy-deep py-20">
         <Container>
-          <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
-            About Ekitai Consulting Ltd.
-          </span>
-          <h1 className="mt-6 max-w-3xl text-4xl font-bold text-white sm:text-5xl">
+          <div className="flex items-center gap-3">
+            <span className="gold-rule" />
+            <span className="text-sm font-semibold uppercase tracking-widest text-gold-400">
+              About Ekitai Consulting Ltd.
+            </span>
+          </div>
+          <h1 className="mt-5 max-w-3xl text-4xl font-bold text-white sm:text-5xl">
             Excellence, Integrity, Innovation.
           </h1>
         </Container>
@@ -95,38 +99,48 @@ export default function AboutPage() {
 
       {/* Executive Summary */}
       <section className="py-20">
-        <Container className="max-w-4xl">
-          <SectionHeading eyebrow="Executive Summary" title="Who We Are" />
-          <div className="mt-6 space-y-5 text-lg leading-relaxed text-slate-600">
-            <p>
-              Ekitai Consulting Ltd. is a goal-oriented and results-driven multidisciplinary
-              consulting firm providing integrated professional services to government
-              institutions, state corporations, development partners, NGOs, and private sector
-              organizations. We bring together a highly skilled team of experts in strategy and
-              governance, human resource management, project and programme management,
-              engineering, procurement and supply chain management, research and analytics, ICT
-              and digital transformation, environmental and social safeguards, institutional
-              capacity building, and facility management to deliver practical, innovative, and
-              sustainable solutions that address complex organizational and development
-              challenges.
-            </p>
-            <p>
-              We are committed to enhancing organizational performance, strengthening
-              institutions, and delivering measurable impact through excellence, integrity,
-              innovation, and client-focused service. By combining technical expertise with
-              international best practices, we support our clients from strategy and planning
-              through implementation, capacity development, procurement, and operational
-              support. Our solutions are designed to improve efficiency, strengthen governance,
-              optimize resources, and promote sustainable development while ensuring the
-              highest standards of quality, environmental stewardship, and social
-              responsibility.
-            </p>
+        <Container className="grid grid-cols-1 gap-12 lg:grid-cols-5 lg:items-center">
+          <div className="lg:col-span-3">
+            <SectionHeading eyebrow="Executive Summary" title="Who We Are" />
+            <div className="mt-6 space-y-5 text-lg leading-relaxed text-slate-600">
+              <p>
+                Ekitai Consulting Ltd. is a goal-oriented and results-driven multidisciplinary
+                consulting firm providing integrated professional services to government
+                institutions, state corporations, development partners, NGOs, and private sector
+                organizations. We bring together a highly skilled team of experts in strategy and
+                governance, human resource management, project and programme management,
+                engineering, procurement and supply chain management, research and analytics, ICT
+                and digital transformation, environmental and social safeguards, institutional
+                capacity building, and facility management to deliver practical, innovative, and
+                sustainable solutions that address complex organizational and development
+                challenges.
+              </p>
+              <p>
+                We are committed to enhancing organizational performance, strengthening
+                institutions, and delivering measurable impact through excellence, integrity,
+                innovation, and client-focused service. By combining technical expertise with
+                international best practices, we support our clients from strategy and planning
+                through implementation, capacity development, procurement, and operational
+                support.
+              </p>
+            </div>
+          </div>
+          <div className="lg:col-span-2">
+            <div className="photo-frame relative aspect-[4/5] w-full overflow-hidden">
+              <Image
+                src="/images/photo-team-laptop.jpg"
+                alt="Ekitai Consulting Ltd. consultants at work"
+                fill
+                sizes="(min-width: 1024px) 400px, 100vw"
+                className="object-cover"
+              />
+            </div>
           </div>
         </Container>
       </section>
 
       {/* Quality Statement */}
-      <section className="bg-slate-50 py-20">
+      <section className="bg-cream-50 py-20">
         <Container>
           <SectionHeading
             eyebrow="Our Promise"
@@ -135,7 +149,7 @@ export default function AboutPage() {
           />
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {qualityPillars.map((pillar) => (
-              <div key={pillar.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div key={pillar.title} className="rounded-xl border border-gold-500/15 bg-white p-6 shadow-sm">
                 <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <pillar.icon className="h-6 w-6 text-gold-400" />
                 </div>
@@ -153,7 +167,7 @@ export default function AboutPage() {
           <SectionHeading eyebrow="What Drives Us" title="Our Core Values" align="center" />
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {coreValues.map((value) => (
-              <div key={value.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div key={value.title} className="rounded-xl border border-gold-500/15 bg-white p-6 shadow-sm">
                 <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <value.icon className="h-6 w-6 text-gold-400" />
                 </div>
@@ -199,7 +213,7 @@ export default function AboutPage() {
           />
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {ethicsPillars.map((pillar) => (
-              <div key={pillar.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div key={pillar.title} className="rounded-xl border border-gold-500/15 bg-white p-6 shadow-sm">
                 <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <pillar.icon className="h-6 w-6 text-gold-400" />
                 </div>

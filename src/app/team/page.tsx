@@ -41,9 +41,12 @@ export default function TeamPage() {
     <div>
       <section className="bg-navy-deep py-20">
         <Container>
-          <span className="inline-block rounded-full border border-gold-400/40 bg-white/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
-            Key Personnel
-          </span>
+          <div className="flex items-center gap-3">
+            <span className="gold-rule" />
+            <span className="text-sm font-semibold uppercase tracking-widest text-gold-400">
+              Key Personnel
+            </span>
+          </div>
           <h1 className="mt-6 max-w-3xl text-4xl font-bold text-white sm:text-5xl">
             Our Team
           </h1>
@@ -60,7 +63,7 @@ export default function TeamPage() {
             {team.map((member) => (
               <div
                 key={member.name}
-                className="rounded-xl border border-slate-200 bg-white p-6 text-center shadow-sm"
+                className="rounded-xl border border-gold-500/15 bg-white p-6 text-center shadow-sm"
               >
                 <div className="icon-tile mx-auto flex h-16 w-16 items-center justify-center rounded-full text-lg font-bold text-gold-400">
                   {getInitials(member.name)}
@@ -75,7 +78,7 @@ export default function TeamPage() {
       </section>
 
       {/* Methodology */}
-      <section className="bg-slate-50 py-20">
+      <section className="bg-cream-50 py-20">
         <Container>
           <SectionHeading
             eyebrow="How We Deliver"
@@ -85,7 +88,7 @@ export default function TeamPage() {
           />
           <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
             {methodology.map((item) => (
-              <div key={item.title} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div key={item.title} className="rounded-xl border border-gold-500/15 bg-white p-6 shadow-sm">
                 <div className="icon-tile inline-flex h-12 w-12 items-center justify-center rounded-lg">
                   <item.icon className="h-6 w-6 text-gold-400" />
                 </div>

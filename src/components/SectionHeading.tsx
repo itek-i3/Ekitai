@@ -14,16 +14,24 @@ export default function SectionHeading({
   return (
     <div className={align === "center" ? "text-center" : "text-left"}>
       {eyebrow && (
-        <span
-          className={`inline-block text-sm font-semibold tracking-widest uppercase ${
-            light ? "text-gold-400" : "text-gold-600"
+        <div
+          className={`flex items-center gap-3 ${
+            align === "center" ? "justify-center" : "justify-start"
           }`}
         >
-          {eyebrow}
-        </span>
+          <span className="gold-rule" />
+          <span
+            className={`text-sm font-semibold tracking-widest uppercase ${
+              light ? "text-gold-400" : "text-gold-600"
+            }`}
+          >
+            {eyebrow}
+          </span>
+          {align === "center" && <span className="gold-rule" />}
+        </div>
       )}
       <h2
-        className={`mt-2 text-3xl sm:text-4xl font-bold ${
+        className={`mt-3 text-3xl sm:text-4xl font-bold ${
           light ? "text-white" : "text-navy-900"
         }`}
       >

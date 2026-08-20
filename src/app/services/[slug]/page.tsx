@@ -85,7 +85,7 @@ export default async function ServiceDetailPage({
         </Container>
       </section>
 
-      <section className="bg-slate-50 py-10">
+      <section className="bg-cream-50 py-10">
         <Container className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <Link
             href={`/services/${previous.slug}`}
